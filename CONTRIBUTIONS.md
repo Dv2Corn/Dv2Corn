@@ -40,3 +40,4 @@ Bug fixes merged into other open-source VPN, proxy and networking projects. Each
 | [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) | [#7396](https://github.com/acmesh-official/acme.sh/pull/7396) Dns_ovh: detect OVH API errors by the HTTP status |
 | [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) | [#5403](https://github.com/python-telegram-bot/python-telegram-bot/pull/5403) Upload files passed as video cover, live photo or poll option media |
 | [alireza0/x-ui](https://github.com/alireza0/x-ui) | [#1655](https://github.com/alireza0/x-ui/pull/1655) Accept TLS handshakes without SNI when the panel domain is an IP |
+| [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | [#1716](https://github.com/HyNetworks/hysteria/pull/1716) Do not treat stream limit errors as connection closed |
