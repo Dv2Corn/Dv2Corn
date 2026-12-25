@@ -41,3 +41,4 @@ Bug fixes merged into other open-source VPN, proxy and networking projects. Each
 | [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) | [#5403](https://github.com/python-telegram-bot/python-telegram-bot/pull/5403) Upload files passed as video cover, live photo or poll option media |
 | [alireza0/x-ui](https://github.com/alireza0/x-ui) | [#1655](https://github.com/alireza0/x-ui/pull/1655) Accept TLS handshakes without SNI when the panel domain is an IP |
 | [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | [#1716](https://github.com/HyNetworks/hysteria/pull/1716) Do not treat stream limit errors as connection closed |
+| [PasarGuard/node_bridge_py](https://github.com/PasarGuard/node_bridge_py) | [#34](https://github.com/PasarGuard/node_bridge_py/pull/34) Report a node answer without an HTTP/1.1 status line clearly |
